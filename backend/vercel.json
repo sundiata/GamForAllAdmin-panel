@@ -1,0 +1,17 @@
+{
+  "builds": [
+    {
+      "src": "islamic_platform/wsgi.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "islamic_platform/wsgi.py"
+    }
+  ],
+  "env": {
+    "PYTHONPATH": "."
+  }
+} 

@@ -1,0 +1,101 @@
+INFO 2025-08-04 16:14:35,224 autoreload 63010 8638042688 Watching for file changes with StatReloader
+INFO 2025-08-04 16:18:29,006 autoreload 65721 8605131328 Watching for file changes with StatReloader
+INFO 2025-08-04 16:22:31,557 autoreload 65721 8605131328 /Users/macbookpro/Desktop/GamForAllStand/backend/users/models.py changed, reloading.
+INFO 2025-08-04 16:22:32,226 autoreload 67320 8632562240 Watching for file changes with StatReloader
+INFO 2025-08-04 16:24:38,357 autoreload 67320 8632562240 /Users/macbookpro/Desktop/GamForAllStand/backend/islamic_platform/settings.py changed, reloading.
+INFO 2025-08-04 16:24:39,865 autoreload 67954 8601436736 Watching for file changes with StatReloader
+INFO 2025-08-04 16:24:57,938 autoreload 67954 8601436736 /Users/macbookpro/Desktop/GamForAllStand/backend/islamic_platform/urls.py changed, reloading.
+INFO 2025-08-04 16:24:58,541 autoreload 68056 8614519360 Watching for file changes with StatReloader
+INFO 2025-08-04 16:55:21,883 autoreload 80091 8608776768 Watching for file changes with StatReloader
+INFO 2025-08-04 16:57:51,459 autoreload 81749 8600306240 Watching for file changes with StatReloader
+ERROR 2025-08-04 16:57:58,554 log 81749 12949987328 Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/decorators.py", line 19, in _wrapped
+    ratelimited = is_ratelimited(request=request, group=group, fn=fn,
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 153, in is_ratelimited
+    usage = get_usage(request, group, fn, key, rate, method, increment)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 169, in get_usage
+    if not _method_match(request, method):
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 93, in _method_match
+    return request.method in [m.upper() for m in method]
+AttributeError: 'UserRegistrationView' object has no attribute 'method'
+ERROR 2025-08-04 16:57:58,555 basehttp 81749 12949987328 "POST /api/auth/register/ HTTP/1.1" 500 112055
+ERROR 2025-08-04 16:58:31,901 log 81749 12949987328 Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/decorators.py", line 19, in _wrapped
+    ratelimited = is_ratelimited(request=request, group=group, fn=fn,
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 153, in is_ratelimited
+    usage = get_usage(request, group, fn, key, rate, method, increment)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 169, in get_usage
+    if not _method_match(request, method):
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 93, in _method_match
+    return request.method in [m.upper() for m in method]
+AttributeError: 'UserRegistrationView' object has no attribute 'method'
+ERROR 2025-08-04 16:58:31,906 basehttp 81749 12949987328 "POST /api/auth/register/ HTTP/1.1" 500 112055
+INFO 2025-08-04 16:58:38,019 basehttp 81749 12949987328 "GET /api/docs/ HTTP/1.1" 200 2168
+ERROR 2025-08-04 16:58:44,593 log 81749 12949987328 Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/views/decorators/csrf.py", line 56, in wrapper_view
+    return view_func(*args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django/views/generic/base.py", line 104, in view
+    return self.dispatch(request, *args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 509, in dispatch
+    response = self.handle_exception(exc)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 469, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 480, in raise_uncaught_exception
+    raise exc
+  File "/opt/anaconda3/lib/python3.9/site-packages/rest_framework/views.py", line 506, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/decorators.py", line 19, in _wrapped
+    ratelimited = is_ratelimited(request=request, group=group, fn=fn,
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 153, in is_ratelimited
+    usage = get_usage(request, group, fn, key, rate, method, increment)
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 169, in get_usage
+    if not _method_match(request, method):
+  File "/opt/anaconda3/lib/python3.9/site-packages/django_ratelimit/core.py", line 93, in _method_match
+    return request.method in [m.upper() for m in method]
+AttributeError: 'UserRegistrationView' object has no attribute 'method'
+ERROR 2025-08-04 16:58:44,593 basehttp 81749 12949987328 "POST /api/auth/register/ HTTP/1.1" 500 112055
+INFO 2025-08-04 16:59:23,105 autoreload 81749 8600306240 /Users/macbookpro/Desktop/GamForAllStand/backend/users/views.py changed, reloading.
+INFO 2025-08-04 16:59:24,082 autoreload 83842 8610640448 Watching for file changes with StatReloader
+INFO 2025-08-04 16:59:33,730 basehttp 83842 12969639936 "POST /api/auth/register/ HTTP/1.1" 201 1413
+INFO 2025-08-04 16:59:42,282 basehttp 83842 12969639936 "POST /api/auth/login/ HTTP/1.1" 200 1426
+INFO 2025-08-04 16:59:51,110 basehttp 83842 12969639936 "GET /api/auth/me/ HTTP/1.1" 200 894
+INFO 2025-08-04 17:00:01,082 basehttp 83842 12969639936 "GET /api/auth/activity/ HTTP/1.1" 200 424
